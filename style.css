@@ -1,0 +1,111 @@
+:root{
+  --bg:#f6f6f6;       /* warna background halaman */
+  --card:#fff;        /* warna kotak kalkulator */
+  --muted:#8b8b8b;    /* warna teks abu */
+  --accent:#3b3b3b;   /* warna utama teks */
+  --btn:#3c4043;      /* warna tombol */
+  --btn-hover:#2f3234;/* warna tombol saat hover */
+  --error:#d9534f;    /* warna merah error */
+  font-family:"Segoe UI",sans-serif;
+}
+
+html,body{
+  height:100%;
+  margin:0;
+  background:linear-gradient(180deg,#f9fafb 0%,#f3f6f5 100%);
+  display:flex;              /* posisi tengah */
+  align-items:center;
+  justify-content:center;
+}
+
+.wrapper{
+  width:360px;               /* lebar max kalkulator */
+  max-width:92%;
+  margin:40px 0;
+}
+
+.card{
+  background:var(--card);     /* kotak putih */
+  border-radius:10px;         /* sudut melengkung */
+  box-shadow:0 10px 30px rgba(30,30,30,0.08); /* bayangan */
+  padding:28px;
+  text-align:center;
+}
+
+h1.title{
+  margin:0 0 12px;
+  font-size:28px;
+  color:var(--accent);
+  font-weight:700;
+  text-align:center;          /* judul rata tengah */
+}
+
+.form-row{
+  text-align:left;            /* label+input rata kiri */
+  margin:12px 0;
+}
+
+label{
+  display:block;
+  font-weight:600;
+  color:var(--accent);
+  margin-bottom:8px;
+}
+
+input[type="number"]{
+  width:100%;                 /* input penuh */
+  padding:12px 14px;
+  border-radius:6px;
+  border:1px solid rgba(0,0,0,0.08);
+  background:linear-gradient(180deg,#fff,#fcfcfc);
+  font-size:14px;
+  color:#222;
+}
+input[type="number"]::placeholder{color:#bfbfbf;}
+
+.ops{
+  display:flex;               /* tombol sejajar */
+  gap:12px;
+  justify-content:space-between;
+  margin:18px 0;
+}
+
+.op-btn{
+  flex:1;
+  height:56px;
+  border-radius:8px;
+  background:var(--btn);
+  color:white;
+  font-size:22px;
+  font-weight:700;
+  cursor:pointer;
+  border:none;
+  transition:transform .08s ease,background .12s ease;
+}
+.op-btn:active{transform:translateY(2px) scale(.997);}
+.op-btn:hover{background:var(--btn-hover);}
+
+.result{
+  margin-top:18px;
+  border-radius:6px;
+  border:1px solid rgba(0,0,0,0.05);
+  padding:18px;
+  background:#fafafa;
+  text-align:center;
+}
+.result .label{color:var(--muted);font-weight:700;margin-bottom:8px;}
+.result .value{font-size:36px;font-weight:800;color:var(--accent);}
+
+.result .error{color:var(--error);} /* pesan error merah */
+
+.note{
+  margin-top:10px;
+  font-size:12px;
+  color:#9a9a9a;
+  text-align:center;
+}
+
+@media(max-width:420px){
+  .op-btn{height:52px;font-size:20px;}
+  .wrapper{padding:0 12px;}
+}

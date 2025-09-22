@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kalkulator Sederhana</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <div class="card" role="application" aria-labelledby="title">
+      <h1 id="title" class="title">Kalkulator Sederhana</h1>
+      <div class="form-row">
+        <label for="a">Angka Pertama:</label>
+        <input id="a" type="number" placeholder="Masukkan angka pertama" step="any" />
+      </div>
+
+      <div class="form-row">
+        <label for="b">Angka Kedua:</label>
+        <input id="b" type="number" placeholder="Masukkan angka kedua" step="any" />
+      </div>
+
+      <div class="ops" role="group" aria-label="Operasi">
+        <button class="op-btn" data-op="+" title="Tambah">+</button>
+        <button class="op-btn" data-op="-" title="Kurangi">−</button>
+        <button class="op-btn" data-op="*" title="Perkali">×</button>
+        <button class="op-btn" data-op="/" title="Bagi">÷</button>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="label">Hasil:</div>
+        <div id="hasil" class="value">0</div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
